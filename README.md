@@ -1,6 +1,6 @@
 # World's Worst Guard Dog: The Snack Heist
 
-Make Fun bounty entry (not yet submitted — the coordinator submits).
+Make Fun bounty entry — submitted, submission ID `01a290ec-dc18-7374-99ae-d5d70cc2d453` (stage checked).
 
 - **Bounty:** "World's Worst Guard Dog: The Snack Heist"
 - **Slug:** `u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a`
